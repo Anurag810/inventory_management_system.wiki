@@ -105,7 +105,7 @@ The following items should be installed in your system:
 # PAGES
 ## 1. Login Page
 
-<img src="product_inventory/images/Login_page.png">
+<img src="../product_inventory/images/Login_page.png">
 
 ## 2. Home Page
 
