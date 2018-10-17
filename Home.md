@@ -113,7 +113,7 @@ The following items should be installed in your system:
 
 ## 3. Add Product modal
 
-<img src="product_inventory/images/Add_productModal.png">
+<img src="https://github.com/Anurag810/myproject/blob/master/product_inventory/images/Add_productModal.pnghttps://github.com/Anurag810/myproject/blob/master/product_inventory/images/Add_productModal.png">
 
 ## 4. Add Location modal
 
